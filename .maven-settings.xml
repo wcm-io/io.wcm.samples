@@ -29,12 +29,27 @@
       <repositories>
 
         <repository>
+          <!-- Google mirror of Maven Central, tried first to reduce requests to Maven Central (rate limiting).
+               Artifacts not yet synced to the mirror (e.g. released shortly before) are resolved from "central" below. -->
+          <id>google-maven-central</id>
+          <url>https://maven-central.storage-download.googleapis.com/maven2/</url>
+          <layout>default</layout>
+          <releases>
+            <enabled>true</enabled>
+            <updatePolicy>daily</updatePolicy>
+          </releases>
+          <snapshots>
+            <enabled>false</enabled>
+          </snapshots>
+        </repository>
+
+        <repository>
           <id>central</id>
           <url>https://repo1.maven.org/maven2/</url>
           <layout>default</layout>
           <releases>
             <enabled>true</enabled>
-            <updatePolicy>never</updatePolicy>
+            <updatePolicy>daily</updatePolicy>
           </releases>
           <snapshots>
             <enabled>false</enabled>
@@ -72,12 +87,27 @@
       <pluginRepositories>
 
         <pluginRepository>
+          <!-- Google mirror of Maven Central, tried first to reduce requests to Maven Central (rate limiting).
+               Artifacts not yet synced to the mirror (e.g. released shortly before) are resolved from "central" below. -->
+          <id>google-maven-central</id>
+          <url>https://maven-central.storage-download.googleapis.com/maven2/</url>
+          <layout>default</layout>
+          <releases>
+            <enabled>true</enabled>
+            <updatePolicy>daily</updatePolicy>
+          </releases>
+          <snapshots>
+            <enabled>false</enabled>
+          </snapshots>
+        </pluginRepository>
+
+        <pluginRepository>
           <id>central</id>
           <url>https://repo1.maven.org/maven2/</url>
           <layout>default</layout>
           <releases>
             <enabled>true</enabled>
-            <updatePolicy>never</updatePolicy>
+            <updatePolicy>daily</updatePolicy>
           </releases>
           <snapshots>
             <enabled>false</enabled>

@@ -19,7 +19,7 @@ jobs:
 
     steps:
       - name: Maven Deploy with Site
-        uses: wcm-io-devops/github-action-maven-deploy-site@v1
+        uses: wcm-io-devops/github-action-maven-deploy-site@v2
         with:
           java-version: 21
           maven-executable: ./mvnw
